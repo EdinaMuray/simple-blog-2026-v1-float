@@ -1,0 +1,102 @@
+/* ===================================
+   CONTENTS (home.css)
+=================================== */
+/*
+   01) 🧩 COMPONENT: PAGE INTRO (layout text)
+   02) 🧩 COMPONENT: TWO COLUMN (layout)
+   03) 📱 RESPONSIVE: MOBILE (<= 700px)
+*/
+
+
+
+/* ===================================
+   01) 🧩 COMPONENT: PAGE INTRO (layout text)
+=================================== */
+
+.page-intro span {
+  display: block;
+}
+
+.banner-image{
+  width: 100%;
+  margin: 0;
+}
+
+.banner-image img{
+  width: 100%;
+  height: 300px;       
+  object-fit: cover;
+  display: block;
+}
+
+.banner-image figcaption{
+  margin: 0.75em 0 2.25em 0;
+  font-size: 1.2em;
+  font-weight: bold;
+  text-align: center; 
+}
+
+
+
+/* ===================================
+   02) 🧩 COMPONENT: TWO COLUMN (layout)
+=================================== */
+
+.two-col {
+  margin: 2.25em 0;
+  overflow: auto;
+}
+
+
+.two-col .two-col__item{
+  float: left;
+  width: 48%;
+  margin: 0;
+}
+
+.two-col .two-col__item:first-child{
+  margin-right: 4%;
+}
+
+.two-col .two-col__item img{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.two-col .two-col__item figcaption{
+  margin: 0.75em 0 0 0;
+  font-size: 1.1em;
+  font-weight: bold;
+  text-align: center; 
+}
+
+
+
+/* ===================================
+   03) 📱 RESPONSIVE: MOBILE (<= 700px)
+=================================== */
+
+@media (max-width: 700px) {
+  
+  .page-intro {
+    padding: 1.2em;
+  }
+
+  .two-col__left,
+  .two-col__right {
+    float: none;
+    width: 100%;
+    padding: 0;
+  }
+
+  .two-col__right {
+    margin-top: 1.2em;
+  }
+
+  .two-col__item {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+  }
+}
